@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura - Editar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <div class="logo">AURA</div>
+        </nav>
+
+        <section class="fade-in">
+            <div class="glass-card edit-container">
+                <h2>Atualizar Passaporte</h2>
+                <form onsubmit="saveProfile(event)">
+                    <div class="input-group">
+                        <label>Nome Completo</label>
+                        <input type="text" id="input-name">
+                    </div>
+                    <div class="input-group">
+                        <label>Cargo / Papel Atual</label>
+                        <input type="text" id="input-role">
+                    </div>
+                    <div class="input-group">
+                        <label>Biografia</label>
+                        <textarea id="input-bio"></textarea>
+                    </div>
+                    <div class="input-group">
+                        <label>Habilidades (separadas por vírgula)</label>
+                        <input type="text" id="input-skills">
+                    </div>
+                    <div class="input-group">
+                        <label>Idiomas</label>
+                        <input type="text" id="input-languages">
+                    </div>
+
+                    <div style="display:flex; gap:15px; margin-top:30px">
+                        <button type="submit" class="btn-primary">Salvar Alterações</button>
+                        <a href="dashboard.html"><button type="button" class="btn-secondary">Cancelar</button></a>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </div>
+    <footer style="text-align:center" ;>
+        <p>© 2025 Plataforma Aura - Global Solution FIAP. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="/js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', populateEditForm);
+    </script>
+</body>
+</html>

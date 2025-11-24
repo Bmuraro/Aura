@@ -1,0 +1,15 @@
+Global Solutions - FIAP - 1ESOR
+
+Participantes:
+Bruno Muraro da Silva - rm561734
+Mikhael Boromelo Duran - rm567467
+Marcelo Checchia Pivello de Toledo - rm568397
+Matheus Adriel de Souza Costa - rm560535
+
+Vídeo Pitch:
+
+https://youtu.be/M7VCzk_AMMU
+
+Deploy:
+
+https://aura-mp1eddohj-brunos-projects-0e60d783.vercel.app/

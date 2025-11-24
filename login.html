@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura - Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">AURA</a></div>
+            <div class="nav-links">
+                <a href="index.html"><button class="btn-secondary" style="border:none;">Voltar</button></a>
+            </div>
+        </nav>
+
+        <section class="fade-in">
+            <div class="auth-container glass-card">
+                <h2 style="margin-bottom: 20px;">Identidade Aura</h2>
+                <form onsubmit="handleLogin(event)">
+                    <div class="input-group">
+                        <label>Email Corporativo</label>
+                        <input type="email" placeholder="seu.nome@empresa.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Senha</label>
+                        <input type="password" placeholder="••••••••" required>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width:100%">Acessar Plataforma</button>
+                </form>
+            </div>
+        </section>
+    </div>
+    <footer style="text-align:center" ;>
+        <p>© 2025 Plataforma Aura - Global Solution FIAP. Todos os direitos reservados.</p>
+    </footer>
+    <script src="/js/script.js"></script>
+</body>
+</html>

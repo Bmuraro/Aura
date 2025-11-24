@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura - Passaporte</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;700&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <nav>
+            <div class="logo">AURA</div>
+            <div class="nav-links">
+                <a href=""><button class="btn-secondary" style="border:none;">Passaporte</button></a>
+                <a href=""><button class="btn-secondary" style="border:none;">Missões</button></a>
+                <a href=""><button class="btn-secondary" style="border:none;">Treinamento</button></a>
+                <button class="btn-secondary" onclick="logout()">Sair</button>
+            </div>
+        </nav>
+
+        <section class="fade-in">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+                <h2>Passaporte de Habilidades Vivas</h2>
+                <a href="edit.html">
+                    <button class="btn-secondary">
+                        <i data-lucide="edit-3" size="16" style="display:inline; margin-right:5px"></i> Editar
+                    </button>
+                </a>
+            </div>
+
+            <div class="dashboard-grid">
+                <div class="glass-card profile-sidebar">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        class="profile-pic">
+                    <h3 id="display-name">Carregando...</h3>
+                    <p class="user-role" id="display-role">...</p>
+                    <div class="contact-info">
+                        <div class="contact-item"><i data-lucide="shield-check" size="16"></i> Verificado em Blockchain
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <h3 style="color:var(--secondary-neon)">Biografia</h3>
+                    <p id="display-bio">...</p>
+
+                    <h3 style="color:var(--secondary-neon); margin-top:30px">Habilidades Validadas</h3>
+                    <div class="skills-grid" id="display-skills"></div>
+
+                    <h3 style="color:var(--secondary-neon); margin-top:30px">Idiomas</h3>
+                    <p id="display-languages">...</p>
+                </div>
+            </div>
+        </section>
+    </div>
+    <footer style="text-align:center" ;>
+        <p>© 2025 Plataforma Aura - Global Solution FIAP. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="/js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', renderDashboard);
+    </script>
+</body>
+
+</html>
